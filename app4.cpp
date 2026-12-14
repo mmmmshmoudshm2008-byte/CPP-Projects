@@ -1,6 +1,9 @@
-ئ
+#include <iostream>
+#include <string>
+#include <cctype>
+using namespace std;
 int main(){
-    string name = "MAhMoud";
+    string name = "MAhMoud"; // maHmOUD
     int nameSize = name.size();
     for(int i = 0; i < nameSize; i++){
         if(isupper(name[i])){
