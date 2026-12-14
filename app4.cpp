@@ -1,7 +1,4 @@
-#include <iostream>
-#include <string>
-#include <cctype>
-using namespace std;
+ئ
 int main(){
     string name = "MAhMoud";
     int nameSize = name.size();
